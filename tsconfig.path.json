@@ -1,0 +1,18 @@
+{
+    "compilerOptions": {
+        "baseUrl": "./",
+        "paths": {
+            "@components/*": ["src/components/*"],
+            "@pages/*": ["src/pages/*"],
+            "@assets/*": ["src/assets/*"],
+            "@hooks/*": ["src/hooks/*"],
+            "@routes/*": ["src/routes/*"],
+            "@utils/*": ["src/utils/*"],
+            "@models/*": ["src/models/*"],
+            "@configs/*": ["src/configs/*"],
+            "@contexts/*": ["src/contexts/*"],
+            "@styles/*": ["src/styles/*"]
+        }
+    },
+    "include": ["src"]
+}
